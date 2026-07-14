@@ -13,6 +13,7 @@ def convert_checkpoint_to_stix(checkpoint_path: str, output_path: str) -> int:
 
     Returns the count of successfully converted records.
     """
+    logger.info("Starting STIX conversion...")
     indicators: list[Indicator] = []
     converted = 0
     skipped = 0
@@ -61,11 +62,17 @@ def convert_checkpoint_to_stix(checkpoint_path: str, output_path: str) -> int:
             )
             indicators.append(indicator)
             converted += 1
+            if converted % 500 == 0:
+                logger.info("Converted %d indicators...", converted)
 
+    logger.info("Building STIX bundle...")
     bundle = Bundle(*indicators)
+    logger.info("Writing STIX bundle to output file...")
     with open(output_path, "w", encoding="utf-8") as f:
+        logger.info("Serializing STIX bundle...")
         f.write(bundle.serialize(pretty=True))
 
+    logger.info("STIX conversion completed successfully.")
     logger.info(
         "Converted %d records (%d skipped) to STIX bundle at %s",
         converted,
