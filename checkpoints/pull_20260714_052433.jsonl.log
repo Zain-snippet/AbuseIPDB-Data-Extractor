@@ -1,5 +1,0 @@
-2026-07-14 10:24:33,935 [INFO] fetcher: Fetching blacklist from AbuseIPDB (confidence>=90, limit=10000)
-2026-07-14 10:24:37,098 [INFO] fetcher: Fetched 10000 blacklist records
-2026-07-14 10:24:37,099 [INFO] writer: Checkpoint file opened: checkpoints\pull_20260714_052433.jsonl
-2026-07-14 10:29:28,052 [INFO] writer: Checkpoint file closed: checkpoints\pull_20260714_052433.jsonl
-2026-07-14 10:41:54,566 [INFO] shutdown: Received SIGINT — graceful shutdown requested

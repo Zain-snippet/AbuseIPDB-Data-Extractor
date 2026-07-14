@@ -70,7 +70,7 @@ def convert_checkpoint_to_stix(checkpoint_path: str, output_path: str) -> int:
     logger.info("Writing STIX bundle to output file...")
     with open(output_path, "w", encoding="utf-8") as f:
         logger.info("Serializing STIX bundle...")
-        f.write(bundle.serialize(pretty=True))
+        f.write(bundle.serialize(pretty=False))
 
     logger.info("STIX conversion completed successfully.")
     logger.info(

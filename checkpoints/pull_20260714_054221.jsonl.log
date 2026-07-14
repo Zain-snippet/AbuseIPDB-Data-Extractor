@@ -1,4 +1,0 @@
-2026-07-14 10:42:21,346 [INFO] fetcher: Fetching blacklist from AbuseIPDB (confidence>=90, limit=10000)
-2026-07-14 10:42:25,806 [INFO] fetcher: Fetched 10000 blacklist records
-2026-07-14 10:42:25,808 [INFO] writer: Checkpoint file opened: checkpoints\pull_20260714_054221.jsonl
-2026-07-14 10:46:52,716 [INFO] writer: Checkpoint file closed: checkpoints\pull_20260714_054221.jsonl
